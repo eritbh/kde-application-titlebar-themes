@@ -15,6 +15,7 @@ A set of application-specific KDE Plasma titlebar themes that match the titlebar
 - [Obsidian](/obsidian)
 - [Slack](/slack)
 - [Spotify](/spotify)
+- [Todoist](/todoist)
 - [Vivado](/vivado)
 - [Visual Studio Code](/vscode)
 - [XIVLauncher](/xivlauncher)
