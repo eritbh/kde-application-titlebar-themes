@@ -12,6 +12,7 @@ A set of application-specific KDE Plasma titlebar themes that match the titlebar
 - [GIMP](/gimp)
 - [Konsole](/konsole)
 - [Microsoft Teams](/teams)
+- [Nexus Mods App](/nexusmodapp)
 - [Obsidian](/obsidian)
 - [Slack](/slack)
 - [Spotify](/spotify)
